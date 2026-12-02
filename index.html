@@ -36,12 +36,12 @@
     <h2>Available Extensions</h2>
 
     <div class="extension">
-        <h3>hello</h3>
-        <p>A simple "hello world" extension demonstrating basic DuckDB extension functionality.</p>
+        <h3>httpfs</h3>
+        <p>HTTP file system extension for reading data from URLs and remote sources.</p>
         <p><strong>Usage:</strong></p>
-        <pre><code>INSTALL hello FROM gjrepo;
-LOAD hello FROM gjrepo;
-SELECT hello();</code></pre>
+        <pre><code>INSTALL httpfs FROM gjrepo;
+LOAD httpfs FROM gjrepo;
+SELECT * FROM read_json('https://example.com/data.json');</code></pre>
     </div>
 
     <h2>Documentation</h2>
