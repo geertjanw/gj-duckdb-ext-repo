@@ -27,7 +27,7 @@
 </head>
 <body>
     <h1>GJ DuckDB Extension Repository</h1>
-    <p>A custom DuckDB extension repository httpfsnstrating how to publish and distribute signed extensions.</p>
+    <p>A custom DuckDB extension repository demonstrating how to publish and distribute signed extensions.</p>
 
     <h2>Quick Start</h2>
     <p>Register this repository with DuckDB 2.0.1+:</p>
@@ -36,12 +36,12 @@
     <h2>Available Extensions</h2>
 
     <div class="extension">
-        <h3>httpfs</h3>
-        <p>HTTP file system for reading data from remote sources.</p>
+        <h3>hello</h3>
+        <p>A simple extension for JSON operations.</p>
         <p><strong>Usage:</strong></p>
-        <pre><code>INSTALL httpfs FROM gjrepo;
-LOAD httpfs FROM gjrepo;
-SELECT httpfs_function();</code></pre>
+        <pre><code>INSTALL hello FROM gjrepo;
+LOAD hello FROM gjrepo;
+SELECT json_object('greeting', 'Hello from your custom extension repository!');</code></pre>
     </div>
 
     <h2>Documentation</h2>
