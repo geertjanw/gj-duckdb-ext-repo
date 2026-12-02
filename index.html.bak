@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GJ DuckDB Extension Repository</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 { color: #000; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
+        pre {
+            background: #f4f4f4;
+            padding: 12px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+        .extension { border: 1px solid #ddd; padding: 15px; margin: 15px 0; border-radius: 6px; }
+        .extension h3 { margin-top: 0; }
+    </style>
+</head>
+<body>
+    <h1>GJ DuckDB Extension Repository</h1>
+    <p>A custom DuckDB extension repository demonstrating how to publish and distribute signed extensions.</p>
+
+    <h2>Quick Start</h2>
+    <p>Register this repository with DuckDB 2.0.1+:</p>
+    <pre><code>CREATE EXTENSION REPOSITORY gjrepo WITH PREFIX 'https://geertjanw.github.io/gj-duckdb-ext-repo';</code></pre>
+
+    <h2>Available Extensions</h2>
+
+    <div class="extension">
+        <h3>httpfs</h3>
+        <p>HTTP file system extension for reading data from URLs and remote sources.</p>
+        <p><strong>Usage:</strong></p>
+        <pre><code>INSTALL httpfs FROM gjrepo;
+LOAD httpfs FROM gjrepo;
+SELECT * FROM read_json('https://example.com/data.json');</code></pre>
+    </div>
+
+    <h2>Documentation</h2>
+    <ul>
+        <li><a href="https://duckdb.org/docs/extensions/overview.html">DuckDB Extensions Documentation</a></li>
+        <li><a href="https://github.com/duckdb/extension-template">Extension Development Template</a></li>
+        <li><a href="https://github.com/geertjanw/gj-duckdb-ext-repo">Repository Source</a></li>
+    </ul>
+
+    <h2>Security</h2>
+    <p>All extensions in this repository are cryptographically signed with RSA-2048. When you register this repository, DuckDB will display the public key fingerprint. Verify it matches the official fingerprint published here.</p>
+
+    <hr>
+    <p><small>Built following the <a href="https://github.com/duckdb/extension-repository-template">DuckDB Extension Repository Template</a></small></p>
+</body>
+</html>
