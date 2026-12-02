@@ -10,7 +10,7 @@ https://geertjanw.github.io/gj-duckdb-ext-repo
 
 ## Supported Extensions
 
-- `httpfs` - HTTP file system extension for reading data from URLs and remote sources (v2.0.0)
+- `demo` - Demo extension showing basic DuckDB extension functionality.(v2.0.0)
 
 ## How to Use
 
@@ -25,13 +25,13 @@ CREATE EXTENSION REPOSITORY gjrepo WITH PREFIX 'https://geertjanw.github.io/gj-d
 
 ```sql
 -- Install
-INSTALL httpfs FROM gjrepo;
+INSTALL demo FROM gjrepo;
 
 -- Load
-LOAD httpfs FROM gjrepo;
+LOAD demo FROM gjrepo;
 
 -- Use it to read JSON from a URL
-SELECT * FROM read_json('https://example.com/data.json');
+SELECT demo_function();
 ```
 
 ## Security
@@ -53,15 +53,15 @@ Verify this fingerprint matches what DuckDB reports when registering the reposit
 │   └── duckdb-extension-repo.json    # Repository metadata and public key
 ├── v2.0.0/
 │   ├── linux_amd64/
-│   │   └── httpfs.duckdb_extension.gz
+│   │   └── demo.duckdb_extension.gz
 │   ├── osx_amd64/
-│   │   └── httpfs.duckdb_extension.gz
+│   │   └── demo.duckdb_extension.gz
 │   ├── osx_arm64/
-│   │   └── httpfs.duckdb_extension.gz
+│   │   └── demo.duckdb_extension.gz
 │   ├── windows_amd64/
-│   │   └── httpfs.duckdb_extension.gz
+│   │   └── demo.duckdb_extension.gz
 │   └── linux_aarch64/
-│       └── httpfs.duckdb_extension.gz
+│       └── demo.duckdb_extension.gz
 ├── README.md
 └── .gitignore
 ```
