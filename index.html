@@ -32,18 +32,26 @@
 
     <h2>Quick Start</h2>
     <p>Register this repository with DuckDB 2.0.1+:</p>
-    <pre><code>SET allow_extension_repositories = 'allowed';
-CREATE EXTENSION REPOSITORY geertjanw.github.io;</code></pre>
+
+    <p><strong>1. Enable custom repositories:</strong></p>
+    <pre><code>SET allow_extension_repositories = 'allowed';</code></pre>
+
+    <p><strong>2. Register the repository:</strong></p>
+    <pre><code>CREATE EXTENSION REPOSITORY geertjanw.github.io;</code></pre>
 
     <h2>Available Extensions</h2>
 
     <div class="extension">
         <h3>hello</h3>
         <p>A simple extension for JSON operations.</p>
-        <p><strong>Usage:</strong></p>
-        <pre><code>INSTALL hello FROM gjrepo;
-LOAD hello FROM gjrepo;
-SELECT json_object('greeting', 'Hello from your custom extension repository!');</code></pre>
+        <p><strong>1. Install the extension:</strong></p>
+        <pre><code>INSTALL hello FROM gjrepo;</code></pre>
+
+        <p><strong>2. Load the extension:</strong></p>
+        <pre><code>LOAD hello FROM gjrepo;</code></pre>
+
+        <p><strong>3. Use it:</strong></p>
+        <pre><code>SELECT json_object('greeting', 'Hello from your custom extension repository!');</code></pre>
     </div>
 
     <h2>Documentation</h2>
