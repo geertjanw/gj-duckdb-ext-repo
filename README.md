@@ -10,7 +10,7 @@ https://geertjanw.github.io/gj-duckdb-ext-repo
 
 ## Supported Extensions
 
-- `hello` - A simple extension for JSON operations (v2.0.0)
+- `waddle` - Template extension for DuckDB v2.0.1
 
 ## How to Use
 
@@ -18,20 +18,21 @@ https://geertjanw.github.io/gj-duckdb-ext-repo
 
 ```sql
 -- DuckDB 2.0.1+
-CREATE EXTENSION REPOSITORY gjrepo WITH PREFIX 'https://geertjanw.github.io/gj-duckdb-ext-repo';
+SET allow_extension_repositories = 'allowed';
+CREATE EXTENSION REPOSITORY geertjanw.github.io;
 ```
 
 ### Install and Load Extensions
 
 ```sql
 -- Install
-INSTALL hello FROM gjrepo;
+INSTALL waddle FROM geertjanw.github.io;
 
 -- Load
-LOAD hello FROM gjrepo;
+LOAD waddle FROM geertjanw.github.io;
 
 -- Use it
-SELECT json_object('greeting', 'Hello from your custom extension repository!');
+SELECT waddle_function();
 ```
 
 ## Security

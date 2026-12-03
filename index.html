@@ -53,16 +53,16 @@
     <h2>Available Extensions</h2>
 
     <div class="extension">
-        <h3>hello</h3>
-        <p>A simple extension for JSON operations.</p>
+        <h3>waddle</h3>
+        <p>A template extension for DuckDB v2.0.1.</p>
         <p><strong>1. Install the extension:</strong></p>
-        <pre><code>INSTALL hello FROM gjrepo;</code></pre>
+        <pre><code>INSTALL waddle FROM geertjanw.github.io;</code></pre>
 
         <p><strong>2. Load the extension:</strong></p>
-        <pre><code>LOAD hello FROM gjrepo;</code></pre>
+        <pre><code>LOAD waddle FROM geertjanw.github.io;</code></pre>
 
         <p><strong>3. Use it:</strong></p>
-        <pre><code>SELECT json_object('greeting', 'Hello from your custom extension repository!');</code></pre>
+        <pre><code>SELECT waddle_function();</code></pre>
     </div>
 
     <h2>Documentation</h2>
