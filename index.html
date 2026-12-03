@@ -31,9 +31,15 @@
     <p>A custom DuckDB extension repository demonstrating how to publish and distribute signed extensions.</p>
 
     <h2>Requirements</h2>
-    <p>First, verify you have DuckDB 2.0.1 or later installed:</p>
+    <p>DuckDB 2.0.1 or later is required. Install or upgrade using:</p>
+    <pre><code>curl https://install.duckdb.org | bash</code></pre>
+
+    <p>Then update your PATH by adding this line to your shell profile (~/.bashrc, ~/.zshrc, etc.):</p>
+    <pre><code>export PATH="/Users/geertjan/.duckdb/cli/latest":$PATH</code></pre>
+
+    <p>Verify the installation:</p>
     <pre><code>duckdb -version</code></pre>
-    <p>If you need to upgrade, see the <a href="https://duckdb.org/download">DuckDB download page</a>.</p>
+    <p>Should show <strong>v2.0.1</strong> or later.</p>
 
     <h2>Quick Start</h2>
     <p>Register this repository with DuckDB 2.0.1+:</p>
